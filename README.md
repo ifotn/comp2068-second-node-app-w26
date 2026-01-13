@@ -9,7 +9,13 @@
 
 `npm i typescript -g` - install TS globally for any project
 
+`npm i axios` - package to make API requests to any url
+
 # TypeScript Error Fix Commands
 
 `npm uninstall tsc typescript -g`
+
 `npm i typscript -g`
+
+# Weather API URL
+https://api.open.meteo.com/v1/forecast?latitude=44.39&longitute=-79.69&current_weather=true
