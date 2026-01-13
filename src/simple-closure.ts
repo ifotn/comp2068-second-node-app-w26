@@ -1,4 +1,4 @@
-function parent(): void {
+function parentFn(): void {
     const message: string = 'Hi, I am the parent';
 
     // try accessing parent var in child fn
@@ -11,4 +11,4 @@ function parent(): void {
 }
 
 // invoke parent fn
-parent();
+parentFn();
