@@ -1,0 +1,1 @@
+{"version":3,"file":"simple-closure.js","sourceRoot":"","sources":["../src/simple-closure.ts"],"names":[],"mappings":";;AAAA,SAAS,MAAM;IACX,MAAM,OAAO,GAAW,qBAAqB,CAAC;IAE9C,uCAAuC;IACvC,SAAS,KAAK;QACV,OAAO,CAAC,GAAG,CAAC,OAAO,CAAC,CAAC;IACzB,CAAC;IAED,kBAAkB;IAClB,KAAK,EAAE,CAAC;AACZ,CAAC;AAED,mBAAmB;AACnB,MAAM,EAAE,CAAC"}
