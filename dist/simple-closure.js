@@ -1,6 +1,4 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-function parent() {
+function parent1() {
     const message = 'Hi, I am the parent';
     // try accessing parent var in child fn
     function child() {
@@ -10,5 +8,4 @@ function parent() {
     child();
 }
 // invoke parent fn
-parent();
-//# sourceMappingURL=simple-closure.js.map
+parent1();

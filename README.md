@@ -8,3 +8,8 @@
 `npx tsc --init` - create tsconfig.json
 
 `npm i typescript -g` - install TS globally for any project
+
+# TypeScript Error Fix Commands
+
+`npm uninstall tsc typescript -g`
+`npm i typscript -g`
